@@ -2,7 +2,7 @@
 
 Software engineer with 7+ years building backend, full-stack and AI-assisted systems.
 
-- 💳 Building payment microservices in C# / .NET 8 with Domain-Driven Design and CQRS at **Zip Co**, a buy now, pay later platform serving millions of customers.
+- 🛡️ Building risk, fraud and decisioning services in C# / .NET 8 with Domain-Driven Design and CQRS at **Zip Co**, a buy now, pay later platform serving millions of customers.
 - 🏠 Founding engineer of **[inMOBI](https://inmobi.co)**, an AI-assisted real-estate platform for Mexico that is live in production (Python/FastAPI, Next.js, PostgreSQL + PostGIS, OpenAI).
 - 🤖 Running day-to-day engineering with Claude Code agents, skills and MCP integrations for planning, review and QA.
 
